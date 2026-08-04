@@ -15,6 +15,15 @@ Section 5 presents the three designs consecutively rather than as numbered subse
 ## Repository layout
 
 ```text
+data/                        # measurement datasets
+├── concurrency/
+├── interval/
+├── ping/
+├── psm/
+├── raw/
+│   ├── skylo/
+│   └── tiantong/
+└── wave_uplink/
 experiments/
 ├── psm/
 │   ├── README.md
@@ -26,6 +35,8 @@ experiments/
 ├── msg3/                 # same layout, without data/
 └── acb/                  # also contains the SNS3 data fetch script
 ```
+
+`data/` contains the processed and raw measurement data. The raw datasets are grouped by the Skylo and Tiantong systems.
 
 `results/reference/` contains archived results used during paper preparation. New runs go to the ignored `results/generated/` directory.
 

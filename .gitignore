@@ -1,0 +1,12 @@
+# Build and runtime artifacts
+**/build/
+**/cmake-cache/
+**/__pycache__/
+**/*.pyc
+**/.lock-*
+**/.waf3-*
+**/*.log
+
+# Generated experiment outputs; curated reference results remain tracked.
+experiments/*/results/generated/
+experiments/acb/ns-3/contrib/satellite/data/

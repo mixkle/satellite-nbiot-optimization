@@ -1,0 +1,2 @@
+strategy,seed,total_sent,total_delivered,ddr,avg_energy_J
+conservative,1,6244,6205,0.993754,2992.89
